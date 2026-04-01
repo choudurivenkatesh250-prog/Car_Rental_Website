@@ -1,0 +1,44 @@
+:root {
+    --bg-color: #f8f9fa;
+    --text-color: #212529;
+    --card-bg: #ffffff;
+}
+
+body.dark-mode {
+    --bg-color: #121212;
+    --text-color: #e0e0e0;
+    --card-bg: #1e1e1e;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.hero-section {
+    background-color: #343a40;
+    color: white;
+}
+
+body.dark-mode .hero-section {
+    background-color: #000000;
+}
+
+.card {
+    background-color: var(card-bg);
+    color: var(--text-color);
+    border: none;
+}
+
+input,
+select,
+.form-control {
+    background-color: var(--card-bg) !important;
+    color: var(--text-color) !important;
+    border: 1px solid #ced4da;
+}
+
+body.dark-mode .form-control {
+    border-color: #444;
+}
